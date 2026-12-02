@@ -1,0 +1,8 @@
+websocket-client
+yfinance
+pandas
+numpy
+plotly
+streamlit
+requests
+scikit-learn
